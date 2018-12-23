@@ -15,5 +15,6 @@ shut up
 so far the only people working are
 * Yegg (thats me)
 * GlitchyPSI (thats him)
+* Nonparallel
 
 join
