@@ -14,6 +14,14 @@ HearPrayer = Replaces ReadLine
 
 Hear = Replaces Read
 
+ConvertTo = Replaces Convert
+
+Hinduism = Replaces ToInt16, short type
+
+Judaism = Replaces ToInt32, int type
+
+Christianity = Replaces ToInt64, long type
+
 ***
 
 "but what do these do" 
