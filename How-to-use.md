@@ -10,9 +10,9 @@ SayLine = Replaces WriteLine
 
 Sayeth = Replaces WriteLine, adds eth to the end of every word (as long as there's a space)
 
-HearPrayer = Replaces ReadLine
+ListenPrayer = Replaces ReadLine
 
-Hear = Replaces Read
+Listen = Replaces Read
 
 ConvertTo = Replaces Convert
 
