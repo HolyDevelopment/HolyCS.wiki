@@ -5,7 +5,7 @@ God.SayLine("Hello World!");
 simple calculator that on ly adds
 ***
 
-```
+```c
 int a // (int might be replaced some time in the future)
 int b
 
