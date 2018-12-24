@@ -1,5 +1,7 @@
 ### Hello World!
+```c
 God.SayLine("Hello World!");
+```
 
 ### Calculator
 simple calculator that on ly adds
