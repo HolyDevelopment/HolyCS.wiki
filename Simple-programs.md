@@ -8,11 +8,11 @@ simple calculator that on ly adds
 ***
 
 ```c
-int a // (int might be replaced some time in the future)
-int b
+int a; // (int might be replaced some time in the future)
+int b;
 
-a = ConvertTo.Judaism() // (might be changed to also include God.HearPrayer() in the parentheses)
-b = ConvertTo.Judaism()
+a = ConvertTo.Judaism(God.ListenPrayer());
+b = ConvertTo.Judaism(God.ListenPrayer());
 
-God.SayLine(a + b) 
+God.SayLine(a + b); 
 ```
