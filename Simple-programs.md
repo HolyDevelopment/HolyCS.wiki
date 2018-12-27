@@ -11,8 +11,8 @@ simple calculator that on ly adds
 int a; // (int might be replaced some time in the future)
 int b;
 
-a = ConvertTo.Judaism(God.ListenPrayer());
-b = ConvertTo.Judaism(God.ListenPrayer());
+a = Convert.Judaism(God.ListenPrayer());
+b = Convert.Judaism(God.ListenPrayer());
 
 God.SayLine(a + b); 
 ```
