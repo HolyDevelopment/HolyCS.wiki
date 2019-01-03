@@ -13,6 +13,8 @@ Convert = Replaces Convert (yes)
 Hinduism = Replaces ToInt16, short type
 Judaism = Replaces ToInt32, int type
 Christianity = Replaces ToInt64, long type
+Passage = Replaces string
+Commandment = Replaces int
 ```
 ***
 
